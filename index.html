@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vextro896 | Official Creator & Sponsor Portal</title>
+  <link rel="stylesheet" href="styles/layout.css">
+  <link rel="stylesheet" href="styles/components.css">
+</head>
+<body>
+
+   <nav class="detached-pager" aria-label="Book Page Navigation">
+    <button class="nav-arrow" id="prevPageBtn" title="Previous Page">&larr; Prev</button>
+    
+    <div class="page-tabs">
+      <button class="page-tab active" data-page="1">01. Overview</button>
+      <button class="page-tab" data-page="2">02. Viral Shorts</button>
+      <button class="page-tab" data-page="3">03. Sponsor Desk</button>
+    </div>
+
+    <button class="nav-arrow" id="nextPageBtn" title="Next Page">Next &rarr;</button>
+  </nav>
+
+    <main class="floating-window">
+    
+    <header class="window-bar">
+      <span class="window-tag">VEXTRO-PORTAL // BOOK VIEW</span>
+      <span class="page-indicator" id="pageCounter">Page 1 of 3</span>
+    </header>
+
+    <section class="book-page active" id="page-1">
+      <div class="hero-split">
+        
+        <div class="hero-left">
+          <div class="channel-box">
+            <span class="handle-badge">@Vextro-h5k</span>
+            <h1>Vextro896</h1>
+            <p class="niche-subtitle">Comedy Edits &bull; Relatable Backbencher Shorts &bull; Plot Twists</p>
+          </div>
+
+          <div class="quote-box">
+            <p class="quote-text" id="quoteDisplay">
+              "Turning 15 seconds of backbencher logic into millions of laughs — zero boring filler, 100% unexpected plot twists."
+            </p>
+            <div class="quote-footer">
+              <span class="quote-tag" id="quoteTag">#CookingByVextro</span>
+              <button type="button" class="text-btn" id="nextQuoteBtn">Next Quote &↻</button>
+            </div>
+          </div>
+
+          <div class="cta-row">
+            <a href="https://youtube.com/@vextro-h5k?si=4MJ8rHRLxsslWoVu" target="_blank" rel="noopener" class="btn btn-primary">
+              Watch on YouTube
+            </a>
+            <button type="button" class="btn btn-outline" id="goToSponsorBtn">
+              Contact for Business
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="logo-circle">
+            <img src="assets/logo.png" alt="Vextro896 Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="logo-fallback" style="display: none;">
+              <span class="jp-text">ヴェクトロ</span>
+              <strong>VEXTRO</strong>
+              <small>896</small>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="stats-strip" id="statsContainer">
+      </div>
+    </section>
+
+    <section class="book-page" id="page-2">
+      <div class="page-header">
+        <div>
+          <h2>Featured Viral Shorts</h2>
+          <p class="muted">Top performing comedy &amp; troll-face edits from @Vextro-h5k</p>
+        </div>
+        <div class="filter-group">
+          <button class="filter-btn active" data-filter="all">All Shorts</button>
+          <button class="filter-btn" data-filter="viral">Crore+ &amp; Lakh+ Hits</button>
+          <button class="filter-btn" data-filter="latest">Recent Drops</button>
+        </div>
+      </div>
+
+      <div class="video-grid" id="videoGrid">
+      </div>
+    </section>
+
+    <section class="book-page" id="page-3">
+      <div class="sponsor-layout">
+        
+        <div class="sponsor-pitch">
+          <h2>Partner With Vextro896</h2>
+          <p class="muted">High-retention Gen-Z comedy shorts with massive organic reach across India.</p>
+
+          <div class="perks-list">
+            <div class="perk-card">
+              <strong>3.6 Crore+ Peak Viral Reach</strong>
+              <p>Proven track record of multi-million view shorts with high replay value and shareability.</p>
+            </div>
+            <div class="perk-card">
+              <strong>Integration Formats Available</strong>
+              <p>60-Second Custom Comedy Skits, Pinned Comment Links, App Shoutouts &amp; Brand Logo Overlays.</p>
+            </div>
+            <div class="perk-card">
+              <strong>Core Audience Demographics</strong>
+              <p>Students, Gamers, Tech &amp; Meme Enthusiasts (Age 15–26) with high engagement rates.</p>
+            </div>
+          </div>
+
+          <button type="button" class="text-btn" id="toggleInboxBtn">
+            Manage Saved Inquiries (<span id="inquiryCount">0</span>)
+          </button>
+        </div>
+
+        <div class="sponsor-form-box">
+          <h3>Send Sponsorship Proposal</h3>
+          <form id="sponsorForm">
+            <div class="field">
+              <label for="brandName">Brand / Agency Name</label>
+              <input type="text" id="brandName" required placeholder="e.g., GamingGear India">
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="brandEmail">Business Email</label>
+                <input type="email" id="brandEmail" required placeholder="partner@brand.com">
+              </div>
+              <div class="field">
+                <label for="collabType">Deliverable Type</label>
+                <select id="collabType">
+                  <option value="Dedicated Funny Short">Dedicated Funny Short</option>
+                  <option value="Pinned Comment + Logo">Pinned Comment + Logo</option>
+                  <option value="Long-Term Brand Ambassador">Brand Ambassador Pack</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="budgetRange">Estimated Campaign Budget (INR)</label>
+              <select id="budgetRange">
+                <option value="₹5,000 - ₹15,000">₹5,000 – ₹15,000 (Single Integration)</option>
+                <option value="₹15,000 - ₹40,000">₹15,000 – ₹40,000 (Dedicated Short)</option>
+                <option value="₹40,000+">₹40,000+ (Multi-Video Bundle)</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="campaignBrief">Campaign Brief / Timeline</label>
+              <textarea id="campaignBrief" rows="3" required placeholder="Tell us about your product and target launch date..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary full-width">Submit Business Inquiry</button>
+            <p class="form-status" id="formStatus"></p>
+          </form>
+        </div>
+
+      </div>
+
+      <div class="inbox-drawer hidden" id="inboxDrawer">
+        <div class="inbox-header">
+          <h4>Saved Sponsor Proposals (LocalStorage DB)</h4>
+          <button type="button" class="text-btn danger" id="clearInboxBtn">Clear All</button>
+        </div>
+        <div id="inboxList" class="inbox-list"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="scripts/data.js"></script>
+  <script src="scripts/main.js"></script>
+</body>
+</html>
